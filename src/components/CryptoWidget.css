@@ -1,0 +1,90 @@
+.crypto-loading,
+.crypto-error {
+  text-align: center;
+  padding: 20px;
+  color: var(--gray-500);
+}
+
+.crypto-error {
+  color: var(--danger);
+}
+
+.crypto-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.crypto-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: var(--gray-50);
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.crypto-item:hover {
+  background: var(--gray-100);
+}
+
+.crypto-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.crypto-name {
+  font-weight: 600;
+  color: var(--gray-900);
+  font-size: 15px;
+}
+
+.crypto-symbol {
+  font-size: 12px;
+  color: var(--gray-500);
+  font-weight: 500;
+}
+
+.crypto-price-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.crypto-price {
+  font-weight: 700;
+  color: var(--gray-900);
+  font-size: 16px;
+}
+
+.crypto-change {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.crypto-change.positive {
+  color: var(--success);
+  background: #d1fae5;
+}
+
+.crypto-change.negative {
+  color: var(--danger);
+  background: #fee2e2;
+}
+
+.crypto-disclaimer {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--gray-200);
+  text-align: center;
+  color: var(--gray-400);
+  font-size: 12px;
+}
